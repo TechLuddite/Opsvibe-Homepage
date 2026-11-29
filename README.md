@@ -1,7 +1,8 @@
 # Opsvibe Homepage
 
-The dev homepage for [TechLuddite](https://github.com/TechLuddite): a single static page listing
-every public project, how to support the work, and who it owes something to.
+The dev homepage for [TechLuddite](https://github.com/TechLuddite): a static site of two pages.
+`index.html` lists selected public projects and upstream contributions. `notes.html` says how to
+support the work and who it owes something to.
 
 **Live:** https://opsvibe.systems/ (the old https://techluddite.github.io/Opsvibe-Homepage/ URL
 redirects there)
