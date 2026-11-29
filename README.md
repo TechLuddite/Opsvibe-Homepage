@@ -10,13 +10,19 @@ redirects there)
 
 ## What it is
 
-Three files and a JSON blob. No framework, no bundler, no `npm install`, nothing to keep patched.
+Static HTML and CSS with one small script. No framework, no bundler, no `npm install`, nothing to
+keep patched. Nothing in this repository generates the HTML. The pages are committed as they are
+served, and the site makes no requests to the GitHub API or any other service at load time.
 
 ```
-index.html          # the whole page
-assets/styles.css   # dark-first, light theme via the toggle or your OS setting
-assets/app.js       # renders the cards, filters/search, fetches live repo stats
-data/repos.json     # the curated copy for each project; edit this, not the HTML
+index.html          # the home page: project index, upstream pull requests, About, Support, Shout-outs
+style.css           # styles for index.html
+app.js              # search box and language filter for the project index on index.html
+notes.html          # About, Support and Shout-outs as a separate page
+styles.css          # styles for notes.html
+favicon.svg         # site icon
+content/            # the frozen content inputs the pages were built from
+evidence/           # GitHub search results and the upstream pull request records behind the lists
 ```
 
 Open `index.html` through any static server and you have the site:
@@ -25,42 +31,33 @@ Open `index.html` through any static server and you have the site:
 python3 -m http.server 8000   # then visit http://localhost:8000
 ```
 
-(`file://` won't work: `app.js` fetches `data/repos.json`, and that's a cross-origin request from
-a file URL.)
+## The project index
 
-## Adding or editing a project
+`index.html` lists the projects grouped by first letter, with a bar of letter links that jump to
+each group. Each entry is written into the HTML. `app.js` reads those entries and hides the ones
+that do not match the search text or the selected language. The search and filter controls carry
+the `hidden` attribute in the HTML and `app.js` removes it, so without JavaScript the controls stay
+hidden and the full list shows.
 
-Edit `data/repos.json`. Each entry takes:
+## Content and evidence
 
-| Field | Purpose |
-| --- | --- |
-| `name` | Repository name, exactly as on GitHub; used to match live stats |
-| `title`, `emoji` | Card heading and badge |
-| `tagline` | One line, bold, above the description |
-| `blurb` | A paragraph. `<code>` and `<em>` are the only tags allowed; everything else is escaped |
-| `highlights` | Up to three or four bullets: the things worth knowing |
-| `stack` | Chips along the bottom; also what the Web/Android/Python filters key off |
-| `live` | Deployed URL, or `null`. A non-null value earns the card its "Live" badge |
-| `repo` | GitHub URL |
-| `accent` | `cyan`, `amber`, `violet`, `emerald`, `rose`, `lime`, `sky`, `orange`, `teal` |
+`content/homepage.json` is the entry point for the content baseline: identity, page copy, projects
+and upstream pull requests. `content/sections.html` holds the About, Support and Shout-outs
+markup. `content/manifest.json` records the content version, the SHA256 hash of each content
+file, and the selection policies. `content/upstream.json` and `content/upstream-manifest.json`
+hold the upstream pull request capture used for the Upstream section. `content/README.md` sets the
+rules for changing anything in that folder.
 
-A public repo that *isn't* in `repos.json` still appears: `app.js` pulls the full public list from
-the GitHub API and appends a plain card for anything it doesn't recognise. So a new project shows
-up here as soon as it's pushed; writing it up properly is optional, and an improvement.
+`evidence/coverage.json` records the GitHub search query and results from the 2026-10-19 capture.
+`evidence/verified-upstream-prs.json` holds the upstream pull request records from that capture.
+The current Upstream section uses the later capture in `content/upstream.json`.
 
-## Live stats, and what happens when they fail
-
-Language, star count and last-push are fetched from the unauthenticated GitHub API on load. That
-endpoint is rate-limited by IP and will sometimes refuse.
-
-When it does, the affected fields render `—` and a note under the grid says why. They do not fall
-back to stale or invented numbers, the same rule the projects themselves are built on.
+The pages show this content as a dated snapshot. They do not fetch live repository data.
 
 ## Deployment
 
 `.github/workflows/deploy.yml` publishes the repository root to GitHub Pages on every push to
-`main`. It parses `data/repos.json` first, so a trailing comma fails the build instead of blanking
-the page.
+`main`. It has no build or validation step.
 
 One-time setup: **Settings → Pages → Source → GitHub Actions**.
 
