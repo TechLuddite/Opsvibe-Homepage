@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "opsvibe-content-2026-11-26-v1",
+  "version": "opsvibe-content-2026-11-28-v1",
   "snapshot": {
-    "as_of": "2026-11-26T22:31:57.366400+00:00",
-    "frozen_at": "2026-11-26T22:31:57.366400+00:00",
+    "as_of": "2026-11-29T01:47:31.998390+00:00",
+    "frozen_at": "2026-11-29T01:47:31.998390+00:00",
     "live": false,
     "network_refresh_performed": true
   },
@@ -14,7 +14,7 @@
   },
   "copy": {
     "attribution_note": "Account ownership and non-fork status do not establish original authorship or exclusive ownership of code. Credit and license terms remain with the respective authors and projects.",
-    "projects_intro": "Public repositories owned by the TechLuddite account, excluding forks and mirrors of other projects. Choose a repository to inspect its description, ownership and source links. Archived projects remain visible.",
+    "projects_intro": "Public repositories owned by the TechLuddite account that the owner selected for this index. Forks are excluded. Choose a repository to inspect its description, ownership and source links. Archived projects remain visible.",
     "upstream_intro": "All discovered public authored pull requests to other owners in this frozen snapshot. Every entry was checked on its source repository. Proposal state and acceptance are kept separate.",
     "snapshot_note": "Frozen as-of snapshot. Source links and states reflect the captured evidence, not live activity.",
     "notes_notice": "Operator-directed content baseline, frozen as of the source snapshot. Biography and acknowledgments are retained from the original homepage, with Twitch and scope corrections. They are not independently reverified portfolio-wide claims."
@@ -23,7 +23,7 @@
     {
       "name": "ai-plays-as-ai-making-paperclips",
       "full_name": "TechLuddite/ai-plays-as-ai-making-paperclips",
-      "description": "A local LLM agent (Ollama + ReAct) playing Universal Paperclips via DOM automation — no API required",
+      "description": "A local LLM agent (Ollama + ReAct) playing Universal Paperclips via DOM automation \u2014 no API required",
       "language": "Python",
       "archived": false,
       "fork": false,
@@ -35,23 +35,9 @@
       "source_url": "https://api.github.com/repos/TechLuddite/ai-plays-as-ai-making-paperclips"
     },
     {
-      "name": "ascii-save",
-      "full_name": "TechLuddite/ascii-save",
-      "description": "ASCII and braille screensaver workshop for Omarchy, seeded with the complete Giants collection",
-      "language": "Python",
-      "archived": false,
-      "fork": false,
-      "html_url": "https://github.com/TechLuddite/ascii-save",
-      "homepage": null,
-      "pushed_at": "2026-10-02T10:07:02Z",
-      "owner": "TechLuddite",
-      "public": true,
-      "source_url": "https://api.github.com/repos/TechLuddite/ascii-save"
-    },
-    {
       "name": "gpg",
       "full_name": "TechLuddite/gpg",
-      "description": "Grace’s Playground: seven small browser games built with HTML, CSS and JavaScript, with no build step.",
+      "description": "Grace\u2019s Playground: seven small browser games built with HTML, CSS and JavaScript, with no build step.",
       "language": "JavaScript",
       "archived": false,
       "fork": false,
@@ -93,7 +79,7 @@
     {
       "name": "jbl",
       "full_name": "TechLuddite/jbl",
-      "description": "Joseph’s Battle Lab: a Pokémon damage calculator, battle simulator, Pokédex, stat explorer and family league tracker.",
+      "description": "Joseph\u2019s Battle Lab: a Pok\u00e9mon damage calculator, battle simulator, Pok\u00e9dex, stat explorer and family league tracker.",
       "language": "JavaScript",
       "archived": false,
       "fork": false,
@@ -127,7 +113,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/kitty-come-home",
       "homepage": "https://kittycomehome.org/",
-      "pushed_at": "2026-09-07T22:57:41Z",
+      "pushed_at": "2026-11-27T05:28:03Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/kitty-come-home"
@@ -141,24 +127,10 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/Luddite-Decisions-GPT2-XL",
       "homepage": null,
-      "pushed_at": "2026-10-01T01:41:12Z",
+      "pushed_at": "2026-11-29T01:42:26Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/Luddite-Decisions-GPT2-XL"
-    },
-    {
-      "name": "Luddite-Decisions-Phi-4-mini",
-      "full_name": "TechLuddite/Luddite-Decisions-Phi-4-mini",
-      "description": "One-pass decision model built on Phi-4-mini-instruct that scores multiple-choice options without generating text.",
-      "language": "Python",
-      "archived": false,
-      "fork": false,
-      "html_url": "https://github.com/TechLuddite/Luddite-Decisions-Phi-4-mini",
-      "homepage": null,
-      "pushed_at": "2026-10-01T01:41:14Z",
-      "owner": "TechLuddite",
-      "public": true,
-      "source_url": "https://api.github.com/repos/TechLuddite/Luddite-Decisions-Phi-4-mini"
     },
     {
       "name": "luddite-gestures",
@@ -169,7 +141,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/luddite-gestures",
       "homepage": null,
-      "pushed_at": "2026-10-18T09:24:56Z",
+      "pushed_at": "2026-11-27T03:54:03Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/luddite-gestures"
@@ -183,7 +155,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/luddite-pxe-dust",
       "homepage": null,
-      "pushed_at": "2026-10-26T07:30:05Z",
+      "pushed_at": "2026-11-29T01:42:46Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/luddite-pxe-dust"
@@ -197,7 +169,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/Luddite-Scout",
       "homepage": "https://techluddite.github.io/Luddite-Scout/",
-      "pushed_at": "2026-11-02T02:54:02Z",
+      "pushed_at": "2026-11-28T05:32:29Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/Luddite-Scout"
@@ -211,7 +183,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/luddite-scout-action",
       "homepage": null,
-      "pushed_at": "2026-11-02T03:04:26Z",
+      "pushed_at": "2026-11-28T08:00:42Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/luddite-scout-action"
@@ -225,24 +197,10 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/luddite-scout-skill",
       "homepage": null,
-      "pushed_at": "2026-11-02T04:45:36Z",
+      "pushed_at": "2026-11-28T06:20:24Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/luddite-scout-skill"
-    },
-    {
-      "name": "luddite-voice-osd",
-      "full_name": "TechLuddite/luddite-voice-osd",
-      "description": "Compact, theme-aware recording and transcription OSD for local Voxtype dictation on Omarchy.",
-      "language": "Python",
-      "archived": false,
-      "fork": false,
-      "html_url": "https://github.com/TechLuddite/luddite-voice-osd",
-      "homepage": null,
-      "pushed_at": "2026-10-19T20:17:00Z",
-      "owner": "TechLuddite",
-      "public": true,
-      "source_url": "https://api.github.com/repos/TechLuddite/luddite-voice-osd"
     },
     {
       "name": "Memory-Wall",
@@ -267,7 +225,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/NetReady",
       "homepage": "https://techluddite.github.io/NetReady/",
-      "pushed_at": "2026-10-11T06:45:31Z",
+      "pushed_at": "2026-11-29T01:42:38Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/NetReady"
@@ -295,10 +253,24 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/odin2-portal-hardware",
       "homepage": null,
-      "pushed_at": "2026-11-08T00:02:13Z",
+      "pushed_at": "2026-11-27T07:08:01Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/odin2-portal-hardware"
+    },
+    {
+      "name": "omarchy-fleet",
+      "full_name": "TechLuddite/omarchy-fleet",
+      "description": "Omarchy Linux distribution, with a manual covering applications and configuration.",
+      "language": "Shell",
+      "archived": false,
+      "fork": false,
+      "html_url": "https://github.com/TechLuddite/omarchy-fleet",
+      "homepage": "https://omarchy.org",
+      "pushed_at": "2026-11-29T01:43:14Z",
+      "owner": "TechLuddite",
+      "public": true,
+      "source_url": "https://api.github.com/repos/TechLuddite/omarchy-fleet"
     },
     {
       "name": "opinionated-omarchy",
@@ -309,7 +281,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/opinionated-omarchy",
       "homepage": "https://techluddite.github.io/opinionated-omarchy/",
-      "pushed_at": "2026-11-26T21:24:30Z",
+      "pushed_at": "2026-11-29T01:42:42Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/opinionated-omarchy"
@@ -317,13 +289,13 @@
     {
       "name": "Opsvibe-Homepage",
       "full_name": "TechLuddite/Opsvibe-Homepage",
-      "description": "TechLuddite’s static developer homepage with public project listings, search and filters.",
+      "description": "TechLuddite\u2019s static developer homepage with public project listings, search and filters.",
       "language": "HTML",
       "archived": false,
       "fork": false,
       "html_url": "https://github.com/TechLuddite/Opsvibe-Homepage",
       "homepage": "https://opsvibe.systems/",
-      "pushed_at": "2026-11-07T21:23:22Z",
+      "pushed_at": "2026-11-26T23:54:35Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/Opsvibe-Homepage"
@@ -337,7 +309,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/SeeFix",
       "homepage": null,
-      "pushed_at": "2026-10-02T09:49:38Z",
+      "pushed_at": "2026-11-27T07:06:57Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/SeeFix"
@@ -881,15 +853,20 @@
     }
   ],
   "operator_direction": {
-    "source": "Owner instruction in a local operator session, 2026-11-26",
-    "scope": "Refresh the project list. Drop every fork from the main section, including repositories that are forks or mirrors in practice. Reference forks in the Upstream section, with their parent, where pull requests exist. All other copy and sections unchanged.",
+    "source": "Owner instruction in a local operator session, 2026-11-28",
+    "scope": "Set the project list to the repositories the owner marked for the portfolio in the project register. Refresh the Upstream section. All other copy and sections unchanged, except the Projects introduction, which now describes a selected list.",
     "design_approval": false,
-    "publication_approval": false,
-    "excluded_as_forks_in_practice": {
-      "mesa": "Self-described fork of the Mesa 3D graphics library, hosted outside GitHub.",
-      "omarchy-fleet": "Mirror of omacom/omarchy carrying fleet work.",
-      "omarchy-fleet-iso": "Mirror of the Omarchy ISO sources carrying fleet work.",
-      "omarchy-fleet-pkgs": "Mirror of the Omarchy package repository build system carrying fleet work."
+    "publication_approval": true,
+    "added_since_previous_baseline": [
+      "omarchy-fleet"
+    ],
+    "removed_since_previous_baseline": [
+      "ascii-save",
+      "Luddite-Decisions-Phi-4-mini",
+      "luddite-voice-osd"
+    ],
+    "selected_mirrors": {
+      "omarchy-fleet": "Mirror of omacom/omarchy carrying fleet work. The previous baseline excluded it as a fork in practice. The owner selected it for this list."
     }
   }
 }

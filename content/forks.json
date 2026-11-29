@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-26T22:31:57.366400+00:00",
+  "as_of": "2026-11-29T01:47:31.998390+00:00",
   "forks": [
     {
       "fork": "TechLuddite/coderev",
@@ -22,6 +22,13 @@
       "parent": "omacom/gliff",
       "parent_url": "https://github.com/omacom/gliff",
       "source": "omacom/gliff"
+    },
+    {
+      "fork": "TechLuddite/InfoDash",
+      "fork_url": "https://github.com/TechLuddite/InfoDash",
+      "parent": "nixfred/InfoDash",
+      "parent_url": "https://github.com/nixfred/InfoDash",
+      "source": "nixfred/InfoDash"
     },
     {
       "fork": "TechLuddite/infomarchy",
@@ -99,6 +106,13 @@
       "parent": "btsouth/toolport",
       "parent_url": "https://github.com/btsouth/toolport",
       "source": "btsouth/toolport"
+    },
+    {
+      "fork": "TechLuddite/voxtype",
+      "fork_url": "https://github.com/TechLuddite/voxtype",
+      "parent": "peteonrails/voxtype",
+      "parent_url": "https://github.com/peteonrails/voxtype",
+      "source": "peteonrails/voxtype"
     }
   ]
 }

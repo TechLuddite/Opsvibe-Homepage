@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
-  "version": "opsvibe-upstream-2026-11-26-2026-11-26-01-bd4b9bd9c79e4b8aa19454790ab4c24f",
-  "run_id": "2026-11-26-01-bd4b9bd9c79e4b8aa19454790ab4c24f",
-  "generation_started_at": "2026-11-26T22:34:48.411620+00:00",
-  "capture_started_at": "2026-11-26T22:34:48.411620+00:00",
-  "as_of": "2026-11-26T22:35:22.469611+00:00",
+  "version": "opsvibe-upstream-2026-11-29-2026-11-28-01-0ca66dd7b7dd497abb1d2b912c19f81c",
+  "run_id": "2026-11-28-01-0ca66dd7b7dd497abb1d2b912c19f81c",
+  "generation_started_at": "2026-11-29T01:47:54.327682+00:00",
+  "capture_started_at": "2026-11-29T01:47:54.327682+00:00",
+  "as_of": "2026-11-29T01:48:31.881598+00:00",
   "status": "complete",
   "sha256": {
-    "upstream.json": "5f8fbe45bb8e575abc13308016b054bed929eb434f8c0fd87da51e5a8ba40312"
+    "upstream.json": "431a489ba44a62e0977d9a29091b50052ef5e744228eb1eb95cd842f9b92a3b8"
   },
   "frozen_sha256": {
-    "homepage.json": "265f23e74c35978c1ee0d8d09b32b5e3303ca5e2c0cf9670eb560da99be1513e",
+    "homepage.json": "c734abde0f8b63a6279b3adb4a9285087a70a35748bbd86805b5acce1d14e962",
     "sections.html": "991a9383ce8f1a507eb46a296b0012516f9bb92d75eebc0de73eb2c0fa069a27",
     "README.md": "18abe914e9404dcf5cd2e07eaefc547c40108d87b0cdfa0e871c31991a8b4fbe",
-    "manifest.json": "830d2bf44491bdbb1d1df81abf2aa6b462c400a445b218142928a4a6b599904c"
+    "manifest.json": "dd382c4096385388109411afddcc36028e7d6084e4af32a7b60c90cc17bbcda2"
   },
   "coverage": {
-    "capture_started_at": "2026-11-26T22:34:48.411620+00:00",
-    "as_of": "2026-11-26T22:35:22.469611+00:00",
+    "capture_started_at": "2026-11-29T01:47:54.327682+00:00",
+    "as_of": "2026-11-29T01:48:31.881598+00:00",
     "live": false,
     "query": "is:pr author:TechLuddite is:public",
-    "search_pages": 3,
-    "search_total": 261,
-    "search_collected": 261,
+    "search_pages": 4,
+    "search_total": 310,
+    "search_collected": 310,
     "incomplete_results": false,
-    "upstream_prs": 52,
+    "upstream_prs": 56,
     "states": {
-      "open": 8,
-      "closed-unmerged": 4,
-      "merged": 40
+      "open": 10,
+      "merged": 42,
+      "closed-unmerged": 4
     },
-    "drafts": 9,
-    "individually_verified": 52,
-    "request_count": 68,
+    "drafts": 10,
+    "individually_verified": 56,
+    "request_count": 75,
     "missing_prior_rechecked": 0,
     "expected_prior_urls": 52,
-    "candidate_urls": 52,
+    "candidate_urls": 56,
     "no_longer_publicly_verifiable": 0,
     "exclusion_reasons": {},
     "scope": "Public authored PRs to targets not owned by TechLuddite. Every record freshly checked after a public-target gate. All discovered verified records included. Historical URLs are rechecked, never reused as record bodies. Merged work grouped by target project. Open proposals and closed-unmerged work kept separate.",
