@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "version": "opsvibe-upstream-2026-11-29-2026-11-28-01-0ca66dd7b7dd497abb1d2b912c19f81c",
-  "run_id": "2026-11-28-01-0ca66dd7b7dd497abb1d2b912c19f81c",
-  "generation_started_at": "2026-11-29T01:47:54.327682+00:00",
-  "capture_started_at": "2026-11-29T01:47:54.327682+00:00",
-  "as_of": "2026-11-29T01:48:31.881598+00:00",
+  "version": "opsvibe-upstream-2026-11-29-2026-11-28-02-76f1c24668e54213af814b22fe23e787",
+  "run_id": "2026-11-28-02-76f1c24668e54213af814b22fe23e787",
+  "generation_started_at": "2026-11-29T01:51:54.393417+00:00",
+  "capture_started_at": "2026-11-29T01:51:54.393417+00:00",
+  "as_of": "2026-11-29T01:52:30.854972+00:00",
   "status": "complete",
   "sha256": {
-    "upstream.json": "431a489ba44a62e0977d9a29091b50052ef5e744228eb1eb95cd842f9b92a3b8"
+    "upstream.json": "93431079efdad64cacecb38ac5f5e06968ed56a79b2c600475d1483bb117859c"
   },
   "frozen_sha256": {
-    "homepage.json": "c734abde0f8b63a6279b3adb4a9285087a70a35748bbd86805b5acce1d14e962",
+    "homepage.json": "85f789aa4403f2724ab9fb44d4c020751727df70877278605def86e0354a8a19",
     "sections.html": "991a9383ce8f1a507eb46a296b0012516f9bb92d75eebc0de73eb2c0fa069a27",
     "README.md": "18abe914e9404dcf5cd2e07eaefc547c40108d87b0cdfa0e871c31991a8b4fbe",
-    "manifest.json": "dd382c4096385388109411afddcc36028e7d6084e4af32a7b60c90cc17bbcda2"
+    "manifest.json": "a9781e5978126012d9e63989da99ea1d92fd2aa41fd0f0b66784650a312f0e5c"
   },
   "coverage": {
-    "capture_started_at": "2026-11-29T01:47:54.327682+00:00",
-    "as_of": "2026-11-29T01:48:31.881598+00:00",
+    "capture_started_at": "2026-11-29T01:51:54.393417+00:00",
+    "as_of": "2026-11-29T01:52:30.854972+00:00",
     "live": false,
     "query": "is:pr author:TechLuddite is:public",
     "search_pages": 4,
-    "search_total": 310,
-    "search_collected": 310,
+    "search_total": 311,
+    "search_collected": 311,
     "incomplete_results": false,
     "upstream_prs": 56,
     "states": {
@@ -34,7 +34,7 @@
     "individually_verified": 56,
     "request_count": 75,
     "missing_prior_rechecked": 0,
-    "expected_prior_urls": 52,
+    "expected_prior_urls": 56,
     "candidate_urls": 56,
     "no_longer_publicly_verifiable": 0,
     "exclusion_reasons": {},
