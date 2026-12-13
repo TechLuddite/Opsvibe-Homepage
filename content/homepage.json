@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "opsvibe-content-2026-11-28-v2",
+  "version": "opsvibe-content-2026-12-13-v1",
   "snapshot": {
-    "as_of": "2026-11-29T01:51:37.760270+00:00",
-    "frozen_at": "2026-11-29T01:51:37.760270+00:00",
+    "as_of": "2026-12-13T10:07:48.772332+00:00",
+    "frozen_at": "2026-12-13T10:07:48.772332+00:00",
     "live": false,
     "network_refresh_performed": true
   },
@@ -47,6 +47,20 @@
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/ascii-save"
+    },
+    {
+      "name": "Bugs",
+      "full_name": "TechLuddite/Bugs",
+      "description": "Human and AI agent communication overlay for Omarchy.",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "html_url": "https://github.com/TechLuddite/Bugs",
+      "homepage": null,
+      "pushed_at": "2026-12-10T10:38:45Z",
+      "owner": "TechLuddite",
+      "public": true,
+      "source_url": "https://api.github.com/repos/TechLuddite/Bugs"
     },
     {
       "name": "gpg",
@@ -196,8 +210,8 @@
       "archived": false,
       "fork": false,
       "html_url": "https://github.com/TechLuddite/Luddite-Scout",
-      "homepage": "https://techluddite.github.io/Luddite-Scout/",
-      "pushed_at": "2026-11-28T05:32:29Z",
+      "homepage": null,
+      "pushed_at": "2026-11-29T23:01:46Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/Luddite-Scout"
@@ -281,7 +295,7 @@
       "fork": false,
       "html_url": "https://github.com/TechLuddite/odin2-portal-hardware",
       "homepage": null,
-      "pushed_at": "2026-11-27T07:08:01Z",
+      "pushed_at": "2026-12-11T11:05:05Z",
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/odin2-portal-hardware"
@@ -299,6 +313,20 @@
       "owner": "TechLuddite",
       "public": true,
       "source_url": "https://api.github.com/repos/TechLuddite/omarchy-fleet"
+    },
+    {
+      "name": "omarchy-odin2-portal",
+      "full_name": "TechLuddite/omarchy-odin2-portal",
+      "description": "Native Omarchy integration and recovery for the AYN Odin 2 Portal",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "html_url": "https://github.com/TechLuddite/omarchy-odin2-portal",
+      "homepage": null,
+      "pushed_at": "2026-12-12T02:02:54Z",
+      "owner": "TechLuddite",
+      "public": true,
+      "source_url": "https://api.github.com/repos/TechLuddite/omarchy-odin2-portal"
     },
     {
       "name": "opinionated-omarchy",
@@ -881,13 +909,13 @@
     }
   ],
   "operator_direction": {
-    "source": "Owner instruction in a local operator session, 2026-11-28",
-    "scope": "Set the project list to the repositories the owner marked for the portfolio in the project register. Refresh the Upstream section. All other copy and sections unchanged, except the Projects introduction, which now describes a selected list.",
+    "source": "Owner instruction in chat, 2026-12-13",
+    "scope": "Add newly public Bugs and omarchy-odin2-portal, refresh odin2-portal-hardware metadata, and remove the dead Luddite-Scout Pages URL.",
     "design_approval": false,
     "publication_approval": true,
     "added_since_previous_baseline": [
-      "ascii-save",
-      "Luddite-Decisions-Phi-4-mini"
+      "Bugs",
+      "omarchy-odin2-portal"
     ],
     "removed_since_previous_baseline": [],
     "selected_mirrors": {
